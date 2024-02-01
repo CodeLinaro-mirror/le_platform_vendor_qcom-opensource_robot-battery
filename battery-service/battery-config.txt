@@ -1,0 +1,34 @@
+LOGFILE = "/var/log/battery/battery_logfile.txt"
+POWER_SUPPLY_SYSFS_PATH = "/sys/class/power_supply/qcom-battmgr-bat/"
+POWER_SUPPLY_NODES:
+capacity
+charge_control_limit
+charge_control_limit_max
+charge_counter
+charge_full
+charge_full_design
+charge_term_current
+charge_type
+constant_charge_current
+constant_charge_current_max"
+current_now
+cycle_count
+device
+health
+hwmon4
+input_current_limit
+power
+present
+status
+subsystem
+technology
+temp
+time_to_full_now
+type
+uevent
+voltage_max
+voltage_now
+waiting_for_supplier
+wakeup27
+faketest
+faketest2
