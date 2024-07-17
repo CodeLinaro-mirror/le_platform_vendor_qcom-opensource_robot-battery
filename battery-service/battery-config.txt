@@ -1,5 +1,5 @@
 LOGFILE = "/var/log/battery/battery_logfile.txt"
-POWER_SUPPLY_SYSFS_PATH = "/sys/class/power_supply/qcom-battmgr-bat/"
+POWER_SUPPLY_SYSFS_PATH = "/sys/class/power_supply/battery/"
 POWER_SUPPLY_NODES:
 capacity
 charge_control_limit
