@@ -1,0 +1,5 @@
+qcom-battery-service (1.0.0) noble; urgency=low
+
+  * Initial release.
+
+ -- Qilong Wang <qilowang@qti.qualcomm.com>  Fri, 28 Mar 2025 08:46:35 +0000
