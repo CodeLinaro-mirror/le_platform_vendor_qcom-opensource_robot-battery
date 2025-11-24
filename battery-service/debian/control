@@ -1,0 +1,16 @@
+Source: qcom-battery-service
+Section: libs
+Priority: optional
+Maintainer: Qilong Wang <qilowang@qti.qualcomm.com>
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13), libdbus-1-dev, autoconf, libtool, automake,
+Standards-Version: 4.6.2
+
+Package: qcom-battery-service
+Architecture: arm64
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ adduser,
+Description: Battery service for qrb-ros battery node

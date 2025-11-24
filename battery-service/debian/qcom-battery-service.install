@@ -1,0 +1,5 @@
+battery-config-default.txt /etc/
+battery-config.txt /etc/
+battery-dbus.conf /etc/dbus-1/system.d/
+battery.service /usr/lib/systemd/system/
+battery_service /sbin/
